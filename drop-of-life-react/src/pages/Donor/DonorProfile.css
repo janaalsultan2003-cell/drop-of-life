@@ -1,0 +1,35 @@
+
+.field input:disabled { background:var(--bg); color:var(--text-muted); cursor:not-allowed; }
+.saveRow { display:flex; align-items:center; gap:12px; flex-wrap:wrap; }
+.savedNote { display:inline-flex; align-items:center; gap:5px; font-size:12.5px; font-weight:700; color:var(--success); animation:fadeIn .25s ease; }
+
+/* Tracking toggle */
+.switchRow { display:flex; align-items:center; justify-content:space-between; gap:16px; cursor:pointer; margin-bottom:12px; }
+.switchRow strong { font-size:14px; }
+.switchRow p { margin:4px 0 0; font-size:12px; line-height:1.6; }
+.switch { position:relative; flex-shrink:0; width:46px; height:26px; }
+.switch input { position:absolute; inset:0; opacity:0; margin:0; cursor:pointer; }
+.switchTrack { position:absolute; inset:0; border-radius:999px; background:var(--border-strong); transition:background .25s; pointer-events:none; }
+.switchTrack::after { content:''; position:absolute; top:3px; inset-inline-start:3px; width:20px; height:20px; border-radius:50%; background:#fff; box-shadow:0 1px 3px rgba(0,0,0,.3); transition:transform .25s var(--ease-spring); }
+.switch input:checked + .switchTrack { background:var(--teal); }
+.switch input:checked + .switchTrack::after { transform:translateX(20px); }
+[dir="rtl"] .switch input:checked + .switchTrack::after { transform:translateX(-20px); }
+.switch input:focus-visible + .switchTrack { box-shadow:0 0 0 4px rgba(30,58,56,.18); }
+
+.trackStatus { display:flex; align-items:flex-start; gap:7px; font-size:12.5px; font-weight:600; line-height:1.6; border-radius:9px; padding:9px 11px; margin:0 0 12px; }
+.trackStatus svg { flex-shrink:0; margin-top:3px; }
+.trackStatus.tone-success { background:var(--success-tint); color:var(--success); }
+.trackStatus.tone-warning { background:var(--warning-tint); color:var(--warning); }
+.trackStatus.tone-muted { background:var(--bg); color:var(--text-muted); }
+.spin { animation:spin 1s linear infinite; }
+@keyframes spin { to { transform:rotate(360deg); } }
+
+.sourcePill { display:inline-flex; align-items:center; gap:5px; font-weight:700; font-size:12px; padding:4px 10px; border-radius:999px; }
+.sourcePill.src-live { background:var(--success-tint); color:var(--success); }
+.sourcePill.src-fixed { background:var(--teal-tint); color:var(--teal); }
+
+/* Fixed address (fallback) */
+.fixedBlock { margin-top:18px; padding-top:16px; border-top:1px solid var(--border); }
+.fixedHead { display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap; margin:0 0 10px; font-weight:800; font-size:13.5px; }
+.fixedHead > span:first-child { display:inline-flex; align-items:center; gap:7px; flex-wrap:wrap; }
+.fixedHead .muted { font-weight:500; font-size:12px; margin-inline-start:4px; }

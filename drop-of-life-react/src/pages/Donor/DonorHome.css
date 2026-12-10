@@ -1,0 +1,12 @@
+.eligibility { display:flex; align-items:center; gap:18px; }
+.eligibilityText p { margin:0 0 6px; display:flex; align-items:center; gap:6px; font-weight:700; font-size:13px; color:var(--success); }
+.eligibilityText .muted { color:var(--text-muted); font-weight:500; font-size:12px; }
+.miniStats { list-style:none; display:flex; flex-direction:column; gap:11px; margin:0; padding:0; }
+.miniStats li { display:flex; justify-content:space-between; font-size:12.5px; color:var(--text-muted); }
+.miniStats strong { font-family:'IBM Plex Sans Arabic'; color:var(--text); font-size:15px; }
+.miniStats strong { font-variant-numeric:tabular-nums; }
+.miniStats li { padding-bottom:10px; border-bottom:1px dashed var(--border); animation:staggerIn .5s var(--ease-out) backwards; }
+.miniStats li:last-child { border-bottom:none; padding-bottom:0; }
+.miniStats li:nth-child(1) { animation-delay:.3s; } .miniStats li:nth-child(2) { animation-delay:.4s; } .miniStats li:nth-child(3) { animation-delay:.5s; }
+.eligibilityText p svg { animation:checkPulse 2.4s ease-in-out 1s infinite; }
+@keyframes checkPulse { 0%,100%{ transform:scale(1); } 50%{ transform:scale(1.18); } }
