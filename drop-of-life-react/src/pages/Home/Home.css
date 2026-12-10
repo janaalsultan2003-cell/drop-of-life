@@ -1,0 +1,73 @@
+.hero { padding:56px 6% 16px; text-align:center; max-width:720px; margin:0 auto; position:relative; z-index:1; }
+
+.hero h1 { font-size:clamp(30px,5.6vw,50px); line-height:1.28; margin-bottom:18px; }
+/* Word-by-word reveal */
+.hero h1 span { display:inline-block; margin-inline-end:10px; animation:wordIn .8s var(--ease-out) backwards; }
+@keyframes wordIn { from{ opacity:0; transform:translateY(22px) scale(.96); filter:blur(8px); } to{ opacity:1; transform:none; filter:none; } }
+.hero h1 .accent { color:var(--primary); background:linear-gradient(100deg, var(--primary) 0%, #C9546B 45%, var(--primary-dark) 55%, var(--primary) 100%); background-size:250% 100%; -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; animation:wordIn .8s var(--ease-out) backwards, accentShift 6s ease-in-out 1.2s infinite; }
+@keyframes accentShift { 0%,100%{ background-position:0% 0; } 50%{ background-position:100% 0; } }
+
+.heroSub { color:var(--text-muted); font-size:15px; line-height:1.85; max-width:500px; margin:0 auto 28px; animation:fadeUp .8s var(--ease-out) .75s backwards; }
+@keyframes fadeUp { from{ opacity:0; transform:translateY(16px); } to{ opacity:1; transform:none; } }
+.heroCta { display:flex; gap:12px; justify-content:center; margin-bottom:38px; animation:fadeUp .8s var(--ease-out) .9s backwards; position:relative; }
+.btnLg { padding:13px 26px; font-size:15px; border-radius:12px; }
+
+/* Pulse rings behind CTA */
+.ctaWrap { position:relative; display:inline-flex; }
+.ctaWrap .btn { z-index:1; }
+.ctaRing { position:absolute; inset:0; border-radius:12px; border:1.5px solid var(--primary); opacity:0; pointer-events:none; animation:ring 2.8s var(--ease-out) infinite; }
+.ctaRing + .ctaRing { animation-delay:1.4s; }
+@keyframes ring { 0%{ transform:scale(1); opacity:.55; } 100%{ transform:scale(1.25, 1.7); opacity:0; } }
+
+.pulseWrap { max-width:600px; margin:0 auto 6px; animation:fadeUp .8s var(--ease-out) 1.05s backwards; position:relative; }
+.pulseLine { width:100%; height:80px; display:block; overflow:visible; }
+.pulseTrack { fill:none; stroke:var(--primary-tint); stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
+.pulsePath { fill:none; stroke:var(--primary); stroke-width:2.5; stroke-linecap:round; stroke-linejoin:round; stroke-dasharray:900; stroke-dashoffset:900; animation:draw 3.6s ease-in-out infinite; filter:drop-shadow(0 0 4px rgba(156,50,71,.35)); }
+@keyframes draw { 0%{stroke-dashoffset:900; opacity:.15;} 8%{opacity:1;} 55%{stroke-dashoffset:0; opacity:1;} 75%{stroke-dashoffset:-40; opacity:.15;} 100%{stroke-dashoffset:-40; opacity:.15;} }
+.pulseDot { fill:#fff; stroke:var(--primary); stroke-width:2.5; filter:drop-shadow(0 0 6px rgba(156,50,71,.8)); }
+.pulseDrop { position:absolute; top:2px; left:50%; transform:translateX(-50%); animation:heartScale 1.15s ease-in-out infinite; filter:drop-shadow(0 4px 8px rgba(156,50,71,.35)); }
+@keyframes heartScale { 0%,100%{transform:translateX(-50%) scale(1);} 15%{transform:translateX(-50%) scale(1.22);} 30%{transform:translateX(-50%) scale(1);} 45%{transform:translateX(-50%) scale(1.12);} }
+
+.stats { display:flex; justify-content:center; gap:44px; flex-wrap:wrap; padding:16px 6% 50px; max-width:720px; margin:0 auto; border-top:1px solid var(--border); }
+.stat { text-align:center; transition:transform .35s var(--ease-spring); }
+.stat:hover { transform:translateY(-3px); }
+.stat strong { display:block; font-family:'IBM Plex Sans Arabic'; font-size:28px; color:var(--primary); font-weight:700; font-variant-numeric:tabular-nums; }
+.stat span { font-size:12px; color:var(--text-muted); }
+
+.section { padding:56px 6%; max-width:900px; margin:0 auto; position:relative; z-index:1; }
+.section h2 { text-align:center; font-size:23px; margin-bottom:10px; }
+/* Heading underline */
+.sectionTitle::after { content:''; display:block; width:46px; height:3px; border-radius:3px; background:var(--primary); margin:12px auto 0; transform:scaleX(0); transition:transform .8s var(--ease-out) .3s; }
+.reveal.in .sectionTitle::after { transform:scaleX(1); }
+.sectionNote { text-align:center; color:var(--text-muted); font-size:13px; margin-bottom:32px; }
+/* Blood types section background */
+.tint { background:linear-gradient(180deg, var(--bg) 0%, #8DB0AA 34%, var(--teal-2) 62%, var(--teal) 82%, var(--teal-dark) 100%); position:relative; z-index:1; overflow:hidden; }
+/* Ambient glows */
+.tint::before, .tint::after { content:''; position:absolute; border-radius:50%; pointer-events:none; z-index:0; }
+.tint::before { width:560px; height:560px; top:28%; right:-160px; background:radial-gradient(circle, rgba(156,50,71,.5) 0%, rgba(156,50,71,0) 65%); animation:glowA 18s ease-in-out infinite alternate; }
+.tint::after { width:620px; height:620px; bottom:-220px; left:-180px; background:radial-gradient(circle, rgba(127,177,169,.45) 0%, rgba(127,177,169,0) 65%); animation:glowB 22s ease-in-out infinite alternate; }
+.gaugeRow { display:flex; gap:16px; flex-wrap:wrap; justify-content:center; }
+.gaugeRow.reveal { transform:none; opacity:1; }
+
+/* Blood type cards */
+.bloodCard {
+  background:linear-gradient(150deg, var(--teal-tint) 0%, #fff 60%, var(--rose-tint) 100%);
+  border:1px solid rgba(30,58,56,.2);
+  border-radius:16px;
+  padding:16px 14px 14px;
+  display:flex; align-items:center; justify-content:center;
+  position:relative; overflow:hidden;
+  transition:transform .4s var(--ease-spring), box-shadow .4s, border-color .3s;
+}
+.bloodCard:hover { transform:translateY(-6px); border-color:rgba(30,58,56,.4); box-shadow:0 18px 30px -18px rgba(30,58,56,.5); }
+/* Card shine */
+.bloodCard::before { content:''; position:absolute; inset:0; background:linear-gradient(115deg, transparent 35%, rgba(255,255,255,.7) 50%, transparent 65%); transform:translateX(-130%); pointer-events:none; }
+.bloodCard:hover::before { animation:shine .9s ease; }
+
+.siteFooter { text-align:center; padding:24px; color:#C9D3D1; font-size:11.5px; background:var(--teal-dark); position:relative; z-index:1; }
+
+@media (max-width:860px) { .stats { gap:26px; } }
+@media (max-width:520px) {
+  .hero h1 { font-size:28px; }
+  .section { padding-left:5%; padding-right:5%; }
+}

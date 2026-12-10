@@ -1,0 +1,11 @@
+.modalBackdrop { position:fixed; inset:0; z-index:60; background:rgba(21,42,40,.45); backdrop-filter:blur(3px); -webkit-backdrop-filter:blur(3px); display:flex; align-items:center; justify-content:center; padding:16px; animation:fadeIn .25s ease; }
+@keyframes fadeIn { from{ opacity:0; } to{ opacity:1; } }
+.modalCard { background:#fff; border-radius:18px; width:100%; max-height:calc(100vh - 32px); display:flex; flex-direction:column; box-shadow:0 30px 70px -30px rgba(0,0,0,.5); animation:modalIn .45s var(--ease-spring); overflow:hidden; }
+.modal-md { max-width:520px; } .modal-sm { max-width:420px; } .modal-lg { max-width:760px; }
+@keyframes modalIn { from{ opacity:0; transform:translateY(24px) scale(.95); } to{ opacity:1; transform:none; } }
+.modalHead { display:flex; align-items:center; justify-content:space-between; padding:16px 20px; border-bottom:1px solid var(--border); background:linear-gradient(150deg, var(--teal-tint) 0%, #fff 70%); }
+.modalHead h3 { font-size:16px; }
+.modalClose { width:34px; height:34px; border-radius:9px; border:1px solid var(--border); background:#fff; color:var(--text-muted); display:flex; align-items:center; justify-content:center; cursor:pointer; transition:transform .3s var(--ease-spring), color .2s; }
+.modalClose:hover { transform:rotate(90deg); color:var(--primary); }
+.modalBody { padding:18px 20px; overflow:auto; }
+.modalFoot { padding:14px 20px; border-top:1px solid var(--border); display:flex; gap:8px; justify-content:flex-end; background:var(--bg); }

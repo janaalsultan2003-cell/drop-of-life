@@ -1,0 +1,12 @@
+.stepper { display:inline-flex; align-items:center; gap:0; border:1.5px solid var(--border-strong); border-radius:11px; overflow:hidden; background:#fff; }
+.stepper button { width:42px; height:40px; border:none; background:#fff; color:var(--teal); cursor:pointer; display:flex; align-items:center; justify-content:center; transition:background .2s; }
+.stepper button:hover:not(:disabled) { background:var(--teal-tint); }
+.stepper button:disabled { color:var(--border-strong); cursor:not-allowed; }
+.stepperValue { min-width:52px; text-align:center; font-family:'IBM Plex Sans Arabic'; font-weight:700; font-size:18px; color:var(--text); border-inline:1.5px solid var(--border); line-height:40px; animation:chipPop .35s var(--ease-spring); }
+
+.segmented { display:inline-flex; background:#fff; border:1px solid var(--border); border-radius:11px; padding:3px; gap:2px; }
+.segmented button { border:none; background:none; padding:7px 14px; border-radius:8px; font-size:12.5px; font-weight:700; color:var(--text-muted); cursor:pointer; transition:background .25s, color .25s; }
+.segmented button:hover { color:var(--teal); }
+.segmented button.active { background:var(--teal); color:#fff; box-shadow:0 6px 14px -8px rgba(30,58,56,.8); animation:chipPop .35s var(--ease-spring); }
+
+.typeTag { display:inline-flex; align-items:center; justify-content:center; min-width:40px; padding:4px 9px; border-radius:8px; font-family:'Inter', sans-serif; font-weight:700; font-size:12.5px; color:var(--primary-dark); background:var(--primary-tint); direction:ltr; unicode-bidi:isolate; }

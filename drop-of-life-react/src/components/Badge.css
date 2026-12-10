@@ -1,0 +1,10 @@
+.badge { display:inline-flex; align-items:center; gap:5px; font-size:11px; font-weight:700; padding:4px 9px; border-radius:999px; white-space:nowrap; animation:badgeIn .45s var(--ease-spring) backwards; }
+@keyframes badgeIn { from{ opacity:0; transform:scale(.7); } to{ opacity:1; transform:none; } }
+.badge-neutral { background:var(--card); color:var(--teal); }
+.badge-success { background:var(--success-tint); color:var(--success); }
+.badge-warning { background:var(--warning-tint); color:var(--warning); }
+.badge-danger { background:var(--primary-tint); color:var(--primary-dark); }
+.badge-info { background:var(--info-tint); color:var(--info); }
+/* Pulsing dot for urgent badges */
+.badge-danger::before, .badge-warning::before { content:''; width:6px; height:6px; border-radius:50%; background:currentColor; animation:badgePulse 1.6s ease-out infinite; }
+@keyframes badgePulse { 0%{ box-shadow:0 0 0 0 currentColor; } 70%{ box-shadow:0 0 0 5px transparent; } 100%{ box-shadow:0 0 0 0 transparent; } }

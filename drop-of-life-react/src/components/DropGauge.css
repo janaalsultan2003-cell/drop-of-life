@@ -1,0 +1,24 @@
+.dg { display:flex; flex-direction:column; align-items:center; gap:5px; }
+.dgSvg { overflow:visible; transition:transform .5s var(--ease-spring); }
+.dgOutline { fill:none; stroke:var(--border); stroke-width:2.5; }
+.dgLabel { font-family:'IBM Plex Sans Arabic'; font-weight:700; font-size:12.5px; }
+.dgSub { font-size:10px; color:var(--text-muted); }
+.dgSub.low { color:var(--primary); font-weight:700; }
+
+/* Liquid rise and counter-moving waves */
+.dgLevel { transform:translateY(94px); transition:transform 1.6s cubic-bezier(.3,.8,.25,1); }
+.dgWave { animation:dgWave 2.6s linear infinite; }
+.dgWaveBack { opacity:.45; animation:dgWaveBack 3.8s linear infinite; }
+@keyframes dgWave { from{ transform:translateX(0); } to{ transform:translateX(-50px); } }
+@keyframes dgWaveBack { from{ transform:translate(-50px,-2px); } to{ transform:translate(0,-2px); } }
+.dgShine { fill:#fff; opacity:.28; }
+
+/* Drop-in bounce */
+.dg .dgSvg { opacity:0; transform:translateY(-14px) scale(.9); }
+.dg.in .dgSvg { animation:dgDrop .8s var(--ease-spring) forwards; }
+.dg.in:hover .dgSvg { animation:none; opacity:1; transform:translateY(-3px) scale(1.05); }
+@keyframes dgDrop {
+  0% { opacity:0; transform:translateY(-14px) scale(.9); }
+  60% { opacity:1; transform:translateY(2px) scale(1.03, .97); }
+  100% { opacity:1; transform:translateY(0) scale(1); }
+}
