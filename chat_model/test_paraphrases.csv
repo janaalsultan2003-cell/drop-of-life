@@ -1,0 +1,69 @@
+intent,lang,text
+common.greeting,ar,هلا والله وغلا
+common.greeting,en,hey hello
+common.thanks,ar,الله يجزاك خير على المساعدة
+common.thanks,en,thank you very much
+common.help,ar,وش الخدمات اللي عندك
+common.help,en,what services do you have
+common.none,ar,وش رايك نطلع البر
+common.none,en,who is the president
+info.about,ar,ابي اعرف وش هي المنصة
+info.about,en,what is this platform about
+info.rules,ar,ايش الشروط عشان اقدر اتبرع
+info.rules,en,what are the requirements for donating
+info.compatibility,ar,فصيلة بي موجب تاخذ من مين
+info.compatibility,en,which types can receive O+
+visitor.register,ar,وش الطريقة عشان اسجل
+visitor.register,en,how can i sign up as a donor
+nearest,ar,ابي اقرب بنك دم في جدة
+nearest,en,closest blood bank in riyadh
+shortage,ar,ايش الفصائل اللي ناقصة
+shortage,en,which blood types are needed now
+donor.eligibility,ar,ودي اعرف متى يحق لي اتبرع
+donor.eligibility,en,am i allowed to donate now
+donor.appointment,ar,متى وقت موعدي بالضبط
+donor.appointment,en,what time is my appointment
+donor.urgent,ar,هل احد محتاج دم مني
+donor.urgent,en,are there urgent calls for me
+nearest,ar,وين اقرب بنك اقدر اتبرع فيه
+nearest,en,which bank is closest to me
+donor.points,ar,كم صار عندي نقاط
+donor.points,en,show my donation history
+donor.tips,ar,وش انتبه له قبل ما اتبرع
+donor.tips,en,what should i do before giving blood
+shortage,ar,وش الفصائل اللي تحت الحد عندنا
+shortage,en,which blood types are critical
+bank.stock_type,ar,كم وحدة باقي من او موجب
+bank.stock_type,en,how many units of B+ left
+bank.forecast,ar,وش التوقعات للنقص هالاسبوع
+bank.forecast,en,what shortage is predicted
+bank.requests,ar,فيه طلبات جديدة من المستشفيات
+bank.requests,en,show pending hospital requests
+bank.appointments,ar,كم متبرع جاي اليوم
+bank.appointments,en,who has appointments today
+bank.expiring,ar,الوحدات اللي صلاحيتها بتخلص
+bank.expiring,en,which units expire soon
+bank.calls,ar,كم متبرع وافق على النداء
+bank.calls,en,how many donors responded
+hospital.requests,ar,وش حالة الطلب اللي ارسلته
+hospital.requests,en,what is the status of my request
+hospital.find,ar,وين القى ايه بي سالب
+hospital.find,en,find A- near the hospital
+hospital.urgency,ar,متى استخدم عاجل جدا
+hospital.urgency,en,when should i choose very urgent
+hospital.how,ar,ابي اسوي طلب دم جديد
+hospital.how,en,how can i order blood
+common.support,ar,ابي رقم الدعم الفني لو سمحت
+common.support,en,how do i reach your support team
+info.health,ar,قبل ثلاث ايام كان فيني زكام اقدر اتبرع
+info.health,en,i had a fever two days ago can i still donate
+info.health,ar,اخذ علاج للضغط هل يمنعني
+info.health,en,does diabetes stop me from donating
+common.howareyou,ar,كيفك عساك بخير
+common.howareyou,en,hey how are you today
+common.bot,ar,انت انسان ولا بوت
+common.bot,en,are you a real person
+common.bye,ar,يلا مع السلامة
+common.bye,en,ok bye see you
+nearest,ar,انا في حي العليا وين اقرب بنك دم
+nearest,en,nearest blood bank to al olaya district

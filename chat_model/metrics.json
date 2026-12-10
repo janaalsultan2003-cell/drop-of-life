@@ -1,0 +1,49 @@
+{
+ "algorithm": "Logistic Regression",
+ "sentences": 1107,
+ "intents": 30,
+ "languages": {
+  "ar": 645,
+  "en": 462
+ },
+ "cross_validation": {
+  "folds": 5,
+  "accuracy": 0.772,
+  "macro_f1": 0.791,
+  "by_language": {
+   "ar": 0.774,
+   "en": 0.771
+  },
+  "accuracy_without_role_filter": 0.745
+ },
+ "paraphrase_test": {
+  "sentences": 68,
+  "accuracy": 1.0,
+  "by_language": {
+   "ar": 1.0,
+   "en": 1.0
+  },
+  "mistakes": []
+ },
+ "confidence_threshold": 0.1,
+ "comparison": {
+  "Logistic Regression": {
+   "accuracy": 0.772,
+   "macro_f1": 0.791,
+   "accuracy_all_classes": 0.745,
+   "paraphrase_accuracy": 1.0
+  },
+  "Linear SVM": {
+   "accuracy": 0.762,
+   "macro_f1": 0.782,
+   "accuracy_all_classes": 0.73,
+   "paraphrase_accuracy": 1.0
+  },
+  "Naive Bayes": {
+   "accuracy": 0.743,
+   "macro_f1": 0.765,
+   "accuracy_all_classes": 0.7,
+   "paraphrase_accuracy": 0.985
+  }
+ }
+}

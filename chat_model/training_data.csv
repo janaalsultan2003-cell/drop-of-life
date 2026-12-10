@@ -1,0 +1,1108 @@
+intent,lang,text
+common.greeting,ar,السلام عليكم
+common.greeting,ar,هلا
+common.greeting,ar,مرحبا
+common.greeting,ar,اهلين
+common.greeting,ar,هاي
+common.greeting,ar,صباح الخير
+common.greeting,ar,مساء الخير
+common.greeting,ar,هلا والله
+common.greeting,ar,هلا وغلا
+common.greeting,ar,مساء النور
+common.greeting,ar,السلام عليكم ورحمة الله
+common.greeting,ar,يا هلا
+common.greeting,ar,هلا بك
+common.greeting,ar,سلام
+common.greeting,ar,اهلا وسهلا
+common.greeting,ar,مرحبا فيك
+common.greeting,ar,صباح النور
+common.greeting,ar,هلا هلا
+common.greeting,ar,مرحبتين
+common.greeting,ar,هلا فيك
+common.greeting,ar,اهلين وسهلين
+common.greeting,ar,هلا بالمساعد
+common.greeting,ar,مساء الورد
+common.greeting,ar,صباح الورد
+common.greeting,ar,هاي مساعد
+common.greeting,ar,سلام عليكم
+common.greeting,ar,حياك
+common.greeting,ar,هلا مساعد قطرة حياة
+common.greeting,ar,هلا والله بالمساعد
+common.greeting,ar,السلام عليكم يا مساعد
+common.greeting,ar,مرحبا يا بوت
+common.greeting,ar,هلا يا قطرة
+common.greeting,ar,يا هلا والله
+common.greeting,ar,اهلين يا مساعد
+common.greeting,ar,هلا وغلا والله
+common.greeting,ar,مسا الخير
+common.greeting,ar,صباحو
+common.greeting,ar,هاي هلا
+common.greeting,en,hello
+common.greeting,en,hi
+common.greeting,en,hey
+common.greeting,en,good morning
+common.greeting,en,good evening
+common.greeting,en,hi there
+common.greeting,en,hello there
+common.greeting,en,hey there
+common.greeting,en,greetings
+common.greeting,en,good afternoon
+common.greeting,en,good day
+common.greeting,en,hiya
+common.greeting,en,hello assistant
+common.greeting,en,hey bot
+common.greeting,en,morning
+common.greeting,en,hello bot
+common.greeting,en,hey assistant
+common.greeting,en,hi drop of life
+common.greeting,en,good morning assistant
+common.greeting,en,yo
+common.thanks,ar,شكرا
+common.thanks,ar,مشكور
+common.thanks,ar,يعطيك العافية
+common.thanks,ar,تسلم
+common.thanks,ar,الله يعطيك العافية
+common.thanks,ar,جزاك الله خير
+common.thanks,ar,شكرا لك
+common.thanks,ar,مشكورة
+common.thanks,ar,تسلم يدك
+common.thanks,ar,الله يسعدك
+common.thanks,ar,ما قصرت
+common.thanks,ar,شكرا جزيلا
+common.thanks,ar,يعطيك الف عافيه
+common.thanks,ar,تمام شكرا
+common.thanks,ar,ممتاز شكرا
+common.thanks,ar,مشكور ما قصرت
+common.thanks,ar,الله يجزاك خير
+common.thanks,ar,يسلمو
+common.thanks,ar,تسلم ما قصرت
+common.thanks,ar,الف شكر
+common.thanks,ar,شكرا على المساعدة
+common.thanks,ar,شكرا لك يا مساعد
+common.thanks,ar,الله يعافيك
+common.thanks,ar,ربي يسعدك
+common.thanks,ar,جزاك الله الف خير
+common.thanks,ar,يعطيك ربي العافية
+common.thanks,ar,شكرا يا بطل
+common.thanks,ar,مشكور يا مساعد
+common.thanks,ar,الله يوفقك
+common.thanks,ar,ثانكس
+common.thanks,en,thanks
+common.thanks,en,thank you
+common.thanks,en,thanks a lot
+common.thanks,en,thank you so much
+common.thanks,en,great thanks
+common.thanks,en,appreciate it
+common.thanks,en,cheers
+common.thanks,en,many thanks
+common.thanks,en,thank you for your help
+common.thanks,en,thanks so much
+common.thanks,en,that was helpful thanks
+common.thanks,en,perfect thank you
+common.thanks,en,thx
+common.thanks,en,ty
+common.thanks,en,thank u
+common.thanks,en,thanks buddy
+common.thanks,en,much appreciated
+common.help,ar,وش تقدر تسوي
+common.help,ar,ايش خدماتك
+common.help,ar,ساعدني
+common.help,ar,وش اسالك
+common.help,ar,كيف تساعدني
+common.help,ar,ابي مساعدة
+common.help,ar,القائمة
+common.help,ar,الخدمات
+common.help,ar,وش عندك
+common.help,ar,ايش الاشياء اللي تعرفها
+common.help,ar,وريني الخدمات
+common.help,ar,ابغى مساعده
+common.help,ar,وش اقدر اسوي هنا
+common.help,ar,عطني الخيارات
+common.help,ar,وش تعرف تسوي
+common.help,ar,محتاج مساعدة
+common.help,ar,وش الخدمات اللي تقدمها
+common.help,ar,عطني قائمة الخدمات
+common.help,ar,وش تقدر تساعدني فيه
+common.help,ar,ابي اشوف الخيارات
+common.help,ar,ممكن تساعدني
+common.help,ar,وش اقدر اسالك عنه
+common.help,ar,ساعدني لو سمحت
+common.help,ar,وش الاشياء اللي تسويها
+common.help,ar,ابي المساعدة
+common.help,ar,كيف تقدر تخدمني
+common.help,ar,ايش اقدر اسوي معك
+common.help,ar,اعرض الخدمات
+common.help,ar,ما ادري وش اسوي
+common.help,ar,ضايع
+common.help,ar,وش اكتب
+common.help,ar,كيف استخدمك
+common.help,ar,وش تسوي بالضبط
+common.help,ar,علمني وش تقدر تسوي
+common.help,en,help
+common.help,en,what can you do
+common.help,en,show me the services
+common.help,en,i need help
+common.help,en,what do you know
+common.help,en,menu
+common.help,en,options
+common.help,en,how can you help me
+common.help,en,what can i ask
+common.help,en,what services are available
+common.help,en,list your services
+common.help,en,i need some help please
+common.help,en,what are my options
+common.help,en,what can i do here
+common.help,en,i am lost
+common.help,en,how do i use you
+common.help,en,what should i type
+common.none,ar,كيف الجو اليوم
+common.none,ar,مين فاز بالمباراة
+common.none,ar,قول نكتة
+common.none,ar,كم الساعة في امريكا
+common.none,ar,وش افضل مطعم
+common.none,ar,ابي اطلب بيتزا
+common.none,ar,وش رايك في الهلال
+common.none,ar,كم سعر الذهب
+common.none,ar,اكتب لي قصيدة
+common.none,ar,وين احسن مكان للسفر
+common.none,ar,ترجم لي هذي الكلمة
+common.none,ar,تحب القهوة
+common.none,ar,وش اخبار السوق
+common.none,ar,كيف احل واجب الرياضيات
+common.none,ar,ابي فيلم حلو
+common.none,ar,وش اسم عاصمة فرنسا
+common.none,ar,شغل لي اغنية
+common.none,ar,وش نسوي الويكند
+common.none,ar,مين احسن لاعب
+common.none,ar,ابي وصفة كبسة
+common.none,ar,وش موعد العيد
+common.none,ar,نروح البحر بكرة
+common.none,ar,كم درجة الحرارة
+common.none,ar,مين بطل الدوري
+common.none,ar,مين يفوز اليوم
+common.none,ar,مين المغني المشهور
+common.none,ar,كيف اطبخ رز
+common.none,ar,متى تبدا المدرسة
+common.none,ar,وش نتيجة المباراة امس
+common.none,ar,مين رئيس امريكا
+common.none,ar,كيف اتعلم برمجة
+common.none,ar,وش افضل جوال
+common.none,ar,متى رمضان السنة الجاية
+common.none,ar,كيف اسوي قهوة
+common.none,ar,وش لون السماء
+common.none,ar,وش رايك في الذكاء الاصطناعي
+common.none,ar,كم سعر الايفون
+common.none,ar,ابي احجز طيران
+common.none,ar,وش احسن مسلسل
+common.none,ar,كيف انحف
+common.none,ar,مين اقوى فريق
+common.none,ar,وش الاكل اللي تحبه
+common.none,ar,وين اروح اليوم
+common.none,ar,ابي اشتري سيارة
+common.none,ar,كيف اذاكر
+common.none,ar,كم الساعة
+common.none,ar,وش التاريخ اليوم
+common.none,en,what is the weather today
+common.none,en,who won the match
+common.none,en,tell me a joke
+common.none,en,what is the capital of france
+common.none,en,recommend a restaurant
+common.none,en,order a pizza
+common.none,en,write me a poem
+common.none,en,what is the price of gold
+common.none,en,play some music
+common.none,en,solve my math homework
+common.none,en,best movie to watch
+common.none,en,who will win the world cup
+common.none,en,how do i cook rice
+common.none,en,recommend a phone
+common.none,en,when does school start
+common.none,en,how do i learn coding
+common.none,en,what is the color of the sky
+common.none,en,book me a flight
+common.none,en,what is the latest news
+common.none,en,how tall is the eiffel tower
+common.none,en,what time is it in london
+common.none,en,who is the best player
+common.none,en,give me a recipe
+common.none,en,lets go to the beach
+common.none,en,how is the traffic
+common.none,en,what is the time
+common.none,en,what day is it
+common.none,en,how to lose weight
+common.none,en,best tv series
+common.none,en,buy a car
+common.none,en,how to study better
+info.about,ar,وش هي قطرة حياة
+info.about,ar,ايش قطرة حياة
+info.about,ar,عرفني على المنصة
+info.about,ar,وش فكرة الموقع
+info.about,ar,ايش يسوي الموقع
+info.about,ar,مين انتم
+info.about,ar,وش هدف المنصة
+info.about,ar,وش الموقع هذا
+info.about,ar,عن قطرة حياة
+info.about,ar,كيف تشتغل المنصة
+info.about,ar,ايش فايدة الموقع
+info.about,ar,وش تقدم المنصة
+info.about,ar,من وراء الموقع
+info.about,en,what is drop of life
+info.about,en,tell me about this platform
+info.about,en,what does this website do
+info.about,en,about the platform
+info.about,en,how does this platform work
+info.about,en,what is this site
+info.about,en,what is the idea of this website
+info.about,en,explain the platform
+info.about,en,what does drop of life offer
+info.about,en,who runs this site
+info.rules,ar,مين يقدر يتبرع
+info.rules,ar,شروط التبرع
+info.rules,ar,ايش شروط التبرع بالدم
+info.rules,ar,كم العمر المسموح للتبرع
+info.rules,ar,اقدر اتبرع وانا عمري 17
+info.rules,ar,كم لازم يكون وزني
+info.rules,ar,كل كم مرة اتبرع
+info.rules,ar,كم المدة بين تبرعين
+info.rules,ar,وش الشروط
+info.rules,ar,هل يقدر اي احد يتبرع
+info.rules,ar,اقدر اتبرع وانا مريض
+info.rules,ar,وزني 45 اقدر اتبرع
+info.rules,ar,الحد الادنى للعمر
+info.rules,ar,كم مرة بالسنة اتبرع
+info.rules,ar,متطلبات التبرع
+info.rules,ar,وش لازم يكون عندي عشان اتبرع
+info.rules,ar,كم لازم يكون عمري عشان اتبرع
+info.rules,ar,المدة بين كل تبرع
+info.rules,ar,هل فيه شروط للوزن
+info.rules,ar,مين ما يقدر يتبرع
+info.rules,ar,وش المتطلبات عشان اتبرع
+info.rules,ar,شروط المتبرع
+info.rules,ar,كم الوزن المطلوب للتبرع
+info.rules,ar,كم مل يسحبون
+info.rules,ar,كم كمية الدم اللي تنسحب
+info.rules,ar,هل التبرع يضر
+info.rules,ar,التبرع خطير؟
+info.rules,ar,كم ياخذ وقت التبرع
+info.rules,en,who can donate
+info.rules,en,donation requirements
+info.rules,en,what are the rules to donate blood
+info.rules,en,minimum age to donate
+info.rules,en,how often can i donate
+info.rules,en,can i donate if i am 17
+info.rules,en,minimum weight for donation
+info.rules,en,eligibility rules
+info.rules,en,how many times a year can i donate
+info.rules,en,who is allowed to donate blood
+info.rules,en,how much should i weigh to donate
+info.rules,en,age limit for blood donation
+info.rules,en,can a 16 year old donate
+info.rules,en,how long between donations
+info.rules,en,what are the donation conditions
+info.rules,en,what do i need to donate blood
+info.rules,en,conditions for blood donation
+info.rules,en,requirements to give blood
+info.rules,en,how much blood do they take
+info.rules,en,is donating safe
+info.rules,en,how long does donation take
+info.compatibility,ar,مين يقدر يعطي O-
+info.compatibility,ar,O+ ياخذ من مين
+info.compatibility,ar,الفصائل المتوافقة مع A+
+info.compatibility,ar,وش الفصائل اللي تناسب B-
+info.compatibility,ar,مين يتبرع لـ AB+
+info.compatibility,ar,فصيلتي A- لمين اقدر اتبرع
+info.compatibility,ar,توافق الفصائل
+info.compatibility,ar,وش الفصيلة اللي تعطي الكل
+info.compatibility,ar,مين المتبرع العام
+info.compatibility,ar,B+ يقدر ياخذ من O-
+info.compatibility,ar,هل A+ تعطي AB+
+info.compatibility,ar,فصيلة او سالب تعطي مين
+info.compatibility,ar,وش يناسب اي بي موجب
+info.compatibility,ar,توافق فصائل الدم
+info.compatibility,ar,مين يقدر ياخذ من فصيلتي
+info.compatibility,ar,فصيلة او موجب تعطي مين
+info.compatibility,ar,الفصائل اللي تقدر تتبرع لـ B+
+info.compatibility,ar,مين يستقبل من AB-
+info.compatibility,ar,اي فصيلة تقدر تعطيني
+info.compatibility,ar,فصيلتي O+ مين اعطي
+info.compatibility,ar,مين يعطي A+
+info.compatibility,ar,التوافق بين الفصائل
+info.compatibility,ar,فصيلة B- تاخذ من وين
+info.compatibility,ar,المستقبل العام
+info.compatibility,ar,مين المستقبل العام
+info.compatibility,ar,AB+ ياخذ من الكل
+info.compatibility,en,who can give to O-
+info.compatibility,en,what blood types are compatible with A+
+info.compatibility,en,who can receive B-
+info.compatibility,en,universal donor
+info.compatibility,en,can O- give to everyone
+info.compatibility,en,blood type compatibility
+info.compatibility,en,AB+ can receive from
+info.compatibility,en,who can donate to A-
+info.compatibility,en,which types match with B+
+info.compatibility,en,can A- give blood to A+
+info.compatibility,en,who can O+ donate to
+info.compatibility,en,compatible donors for AB-
+info.compatibility,en,is O- the universal donor
+info.compatibility,en,universal recipient
+info.compatibility,en,which types can give to me
+info.compatibility,en,compatible types for O+
+info.compatibility,en,who can receive my blood
+visitor.register,ar,كيف اسجل
+visitor.register,ar,كيف اسجل كمتبرع
+visitor.register,ar,ابي اسجل
+visitor.register,ar,طريقة التسجيل
+visitor.register,ar,كيف اصير متبرع
+visitor.register,ar,ابي اتبرع وش اسوي
+visitor.register,ar,انشاء حساب
+visitor.register,ar,ابغى افتح حساب
+visitor.register,ar,وين اسجل
+visitor.register,ar,خطوات التسجيل
+visitor.register,ar,كيف انضم
+visitor.register,ar,ابي اكون متبرع
+visitor.register,ar,التسجيل في الموقع
+visitor.register,ar,اسوي حساب جديد
+visitor.register,en,how do i register
+visitor.register,en,sign up
+visitor.register,en,create an account
+visitor.register,en,how to become a donor
+visitor.register,en,i want to register
+visitor.register,en,register as a donor
+visitor.register,en,how do i join
+visitor.register,en,how do i make an account
+visitor.register,en,i want to become a donor
+visitor.register,en,registration steps
+visitor.register,en,open a new account
+visitor.register,en,where do i sign up
+nearest,ar,وين اقرب بنك دم
+nearest,ar,اقرب بنك دم لي
+nearest,ar,بنوك الدم في الرياض
+nearest,ar,وين اتبرع في جدة
+nearest,ar,ابي بنك دم في الدمام
+nearest,ar,بنوك الدم القريبة
+nearest,ar,فيه بنك دم في الخبر
+nearest,ar,بنوك الظهران
+nearest,ar,وين القى بنك دم
+nearest,ar,مواقع بنوك الدم
+nearest,ar,اقرب مكان للتبرع
+nearest,ar,بنك دم قريب
+nearest,ar,وين اقرب بنك
+nearest,ar,البنوك القريبة مني
+nearest,ar,وين اتبرع
+nearest,ar,اقرب مكان اتبرع فيه
+nearest,ar,بنك دم جنبي
+nearest,ar,ابي بنك قريب
+nearest,ar,وين اروح اتبرع
+nearest,ar,اقرب بنك دم مني
+nearest,ar,ابي اقرب بنك لحي النرجس
+nearest,ar,وين اقرب بنك من حي الملقا
+nearest,ar,انا في حي الروضة وين اقرب بنك
+nearest,ar,بنك دم قريب من حينا
+nearest,ar,انا ساكن في جدة وين اتبرع
+nearest,ar,وين اقرب مستشفى اتبرع فيه
+nearest,ar,وين القى بنك دم قريب من بيتي
+nearest,ar,اقرب بنك من موقعي
+nearest,ar,وين اتبرع قريب مني
+nearest,ar,ابي مكان تبرع قريب
+nearest,en,nearest blood bank
+nearest,en,blood banks in riyadh
+nearest,en,where can i donate in jeddah
+nearest,en,blood bank near me
+nearest,en,blood banks in dammam
+nearest,en,closest donation center
+nearest,en,nearest banks
+nearest,en,where can i donate
+nearest,en,blood banks near me
+nearest,en,closest bank to me
+nearest,en,banks close to me
+nearest,en,blood bank in khobar
+nearest,en,donation centers in dhahran
+nearest,en,where is the nearest place to donate
+nearest,en,find a blood bank near me
+nearest,en,blood bank close by
+nearest,en,nearest donation center to me
+nearest,en,closest blood bank
+nearest,en,nearest blood bank to my district
+nearest,en,blood bank near my neighborhood
+nearest,en,where can i donate near my home
+nearest,en,closest blood bank from my location
+shortage,ar,وش الفصائل المطلوبة
+shortage,ar,ايش اكثر فصيلة محتاجينها
+shortage,ar,الفصائل الناقصة الحين
+shortage,ar,وش الفصيلة اللي فيها نقص
+shortage,ar,وش اكثر دم مطلوب
+shortage,ar,فيه نقص في الدم
+shortage,ar,الفصائل المحتاجة
+shortage,ar,وش الفصائل اللي تحتاجونها
+shortage,ar,حالة المخزون العامة
+shortage,ar,وش الفصائل تحت حد الامان
+shortage,ar,الفصائل الحرجة
+shortage,ar,وش ناقص عندنا
+shortage,ar,المخزون الناقص
+shortage,ar,فيه نقص
+shortage,ar,حالة المخزون
+shortage,ar,وش الفصائل القليلة
+shortage,ar,وش اللي ناقص في البنك
+shortage,ar,تحت الحد
+shortage,ar,المخزون الحرج
+shortage,ar,وش وضع المخزون
+shortage,ar,الفصائل الحرجة الحين
+shortage,ar,وش الفصائل اللي في خطر
+shortage,en,most needed blood types
+shortage,en,which blood type is in shortage
+shortage,en,what blood types do you need
+shortage,en,blood shortage now
+shortage,en,which types are low
+shortage,en,critical types
+shortage,en,which types are below safety
+shortage,en,what is low in stock
+shortage,en,stock status
+shortage,en,low stock
+shortage,en,inventory status
+shortage,en,what blood is needed the most
+shortage,en,which blood types are running low
+shortage,en,is there a blood shortage
+shortage,en,show low stock types
+shortage,en,what is below the safety level
+shortage,en,critical blood types
+shortage,en,types below safety level
+shortage,en,which types are short
+donor.eligibility,ar,متى اقدر اتبرع
+donor.eligibility,ar,اقدر اتبرع الحين
+donor.eligibility,ar,متى اقدر اتبرع مرة ثانية
+donor.eligibility,ar,امتى ينفع اتبرع
+donor.eligibility,ar,هل انا مؤهل
+donor.eligibility,ar,اهليتي
+donor.eligibility,ar,باقي كم يوم واتبرع
+donor.eligibility,ar,متى موعد تبرعي الجاي
+donor.eligibility,ar,ينفع اتبرع اليوم
+donor.eligibility,ar,هل يحق لي اتبرع
+donor.eligibility,ar,متى يسمح لي اتبرع
+donor.eligibility,ar,اقدر اتبرع ولا لا
+donor.eligibility,ar,حالتي للتبرع
+donor.eligibility,ar,كم باقي على تبرعي
+donor.eligibility,ar,اقدر احجز الحين
+donor.eligibility,ar,متى يسمح لي ارجع اتبرع
+donor.eligibility,ar,كم باقي واقدر اتبرع
+donor.eligibility,ar,خلصت مدة الانتظار
+donor.eligibility,ar,اقدر اتبرع هالاسبوع
+donor.eligibility,ar,اقدر اتبرع بكرة
+donor.eligibility,ar,صار يحق لي اتبرع
+donor.eligibility,ar,مسموح لي اتبرع الحين
+donor.eligibility,en,when can i donate
+donor.eligibility,en,can i donate now
+donor.eligibility,en,am i eligible
+donor.eligibility,en,when can i donate again
+donor.eligibility,en,my eligibility
+donor.eligibility,en,how many days until i can donate
+donor.eligibility,en,can i give blood today
+donor.eligibility,en,am i able to donate
+donor.eligibility,en,is it too soon to donate again
+donor.eligibility,en,when am i eligible again
+donor.eligibility,en,can i give blood now
+donor.eligibility,en,how long until i can donate
+donor.eligibility,en,can i book now
+donor.eligibility,en,is my waiting period over
+donor.eligibility,en,can i donate this week
+donor.eligibility,en,can i donate tomorrow
+donor.eligibility,en,am i allowed to give blood again
+donor.appointment,ar,موعدي
+donor.appointment,ar,متى موعدي
+donor.appointment,ar,وين موعدي
+donor.appointment,ar,عندي موعد
+donor.appointment,ar,موعد التبرع حقي
+donor.appointment,ar,ابي احجز موعد
+donor.appointment,ar,كيف احجز
+donor.appointment,ar,كيف الغي موعدي
+donor.appointment,ar,تفاصيل موعدي
+donor.appointment,ar,ابغى احجز
+donor.appointment,ar,حجز موعد
+donor.appointment,ar,وقت موعدي
+donor.appointment,ar,وين احجز
+donor.appointment,ar,ابي اغير موعدي
+donor.appointment,en,my appointment
+donor.appointment,en,when is my appointment
+donor.appointment,en,book an appointment
+donor.appointment,en,how do i book
+donor.appointment,en,cancel my appointment
+donor.appointment,en,where is my appointment
+donor.appointment,en,reschedule
+donor.appointment,en,do i have an appointment
+donor.appointment,en,show my booking
+donor.appointment,en,i want to book a slot
+donor.appointment,en,when do i go to donate
+donor.appointment,en,change my appointment
+donor.urgent,ar,فيه طلبات عاجلة
+donor.urgent,ar,الطلبات العاجلة
+donor.urgent,ar,احد يحتاج دمي
+donor.urgent,ar,فيه نداء لي
+donor.urgent,ar,وش النداءات اللي جتني
+donor.urgent,ar,هل فيه مريض يحتاجني
+donor.urgent,ar,النداءات
+donor.urgent,ar,وصلني نداء
+donor.urgent,ar,فيه احد محتاج فصيلتي
+donor.urgent,ar,طلبات التبرع لي
+donor.urgent,en,urgent requests
+donor.urgent,en,does anyone need my blood
+donor.urgent,en,any calls for me
+donor.urgent,en,urgent calls
+donor.urgent,en,is there a patient who needs me
+donor.urgent,en,my urgent requests
+donor.urgent,en,do i have any requests
+donor.urgent,en,is someone asking for my blood type
+donor.urgent,en,show urgent donation calls
+donor.urgent,en,any patients need me
+donor.points,ar,كم نقاطي
+donor.points,ar,نقاطي
+donor.points,ar,كم مرة تبرعت
+donor.points,ar,سجل تبرعاتي
+donor.points,ar,تبرعاتي السابقة
+donor.points,ar,عدد تبرعاتي
+donor.points,ar,وش رصيد نقاطي
+donor.points,ar,متى اخر مرة تبرعت
+donor.points,ar,تاريخ تبرعاتي
+donor.points,ar,كم نقطة عندي
+donor.points,ar,نقطه كم صارت
+donor.points,ar,وش مجموع النقاط
+donor.points,ar,رصيدي من النقاط
+donor.points,ar,كم تبرع سويت
+donor.points,en,my points
+donor.points,en,how many points do i have
+donor.points,en,how many times have i donated
+donor.points,en,my donation history
+donor.points,en,my previous donations
+donor.points,en,when did i last donate
+donor.points,en,how many points did i earn
+donor.points,en,show my points
+donor.points,en,how many donations have i made
+donor.points,en,my reward points
+donor.points,en,points balance
+donor.points,en,total points
+donor.tips,ar,وش اسوي قبل التبرع
+donor.tips,ar,نصايح قبل التبرع
+donor.tips,ar,كيف اتجهز للتبرع
+donor.tips,ar,وش اسوي بعد التبرع
+donor.tips,ar,ناكل قبل التبرع
+donor.tips,ar,هل اشرب ماء قبل التبرع
+donor.tips,ar,نصائح التبرع
+donor.tips,ar,وش اتجنب بعد التبرع
+donor.tips,ar,اقدر العب رياضة بعد التبرع
+donor.tips,ar,كيف ارتاح بعد التبرع
+donor.tips,ar,قبل لا اتبرع وش اسوي
+donor.tips,ar,وش احتاج اسوي قبل الموعد
+donor.tips,ar,وش اكل قبل التبرع
+donor.tips,ar,اقدر اسوق بعد التبرع
+donor.tips,ar,بعد التبرع اقدر اروح الدوام
+donor.tips,ar,متى اشيل اللصقة
+donor.tips,ar,وش اشرب بعد التبرع
+donor.tips,ar,كم ارتاح بعد التبرع
+donor.tips,ar,اقدر اروح النادي بعد التبرع
+donor.tips,ar,نصيحة بعد التبرع
+donor.tips,en,tips before donating
+donor.tips,en,how to prepare for donation
+donor.tips,en,what to do after donating
+donor.tips,en,should i eat before donating
+donor.tips,en,donation tips
+donor.tips,en,can i exercise after donating
+donor.tips,en,what should i eat before donating
+donor.tips,en,how to recover after donating
+donor.tips,en,advice after giving blood
+donor.tips,en,preparation for blood donation
+donor.tips,en,can i drive after donating
+donor.tips,en,what to drink after donating
+donor.tips,en,how long should i rest after donating
+donor.tips,en,can i go to the gym after donating
+bank.stock_type,ar,كم عندنا O-
+bank.stock_type,ar,كم وحدة A+ في المخزون
+bank.stock_type,ar,مخزون B- كم
+bank.stock_type,ar,باقي كم من AB+
+bank.stock_type,ar,كم عندنا او سالب
+bank.stock_type,ar,عدد وحدات اي موجب
+bank.stock_type,ar,كم باقي B+
+bank.stock_type,ar,مخزون O+
+bank.stock_type,ar,كم وحدة عندنا من A-
+bank.stock_type,en,how many O- units
+bank.stock_type,en,how much A+ do we have
+bank.stock_type,en,stock of B-
+bank.stock_type,en,units of AB+ left
+bank.stock_type,en,O+ stock
+bank.stock_type,en,how much O+ is left
+bank.stock_type,en,count of A- units
+bank.stock_type,en,how many B+ do we have in stock
+bank.stock_type,en,AB+ units available
+bank.forecast,ar,تنبؤ النقص
+bank.forecast,ar,وش متوقع ينقص
+bank.forecast,ar,فيه نقص متوقع هالاسبوع
+bank.forecast,ar,التنبؤ بالنقص
+bank.forecast,ar,وش يقول المودل
+bank.forecast,ar,توقعات الاسبوع الجاي
+bank.forecast,ar,وش الطلب المتوقع
+bank.forecast,ar,هل بيصير نقص
+bank.forecast,ar,التوقعات
+bank.forecast,en,shortage forecast
+bank.forecast,en,expected shortage
+bank.forecast,en,what does the model predict
+bank.forecast,en,forecast for next week
+bank.forecast,en,predicted demand
+bank.forecast,en,will we run out of any type
+bank.forecast,en,prediction for next week
+bank.forecast,en,what shortages are coming
+bank.forecast,en,show the forecast
+bank.requests,ar,الطلبات اللي تنتظرني
+bank.requests,ar,الطلبات الواردة
+bank.requests,ar,فيه طلبات جديدة
+bank.requests,ar,كم طلب عندي
+bank.requests,ar,طلبات المستشفيات
+bank.requests,ar,وش الطلبات المعلقة
+bank.requests,ar,طلبات اليوم
+bank.requests,ar,فيه مستشفى طالب دم
+bank.requests,en,pending requests
+bank.requests,en,incoming requests
+bank.requests,en,any new requests
+bank.requests,en,hospital requests
+bank.requests,en,how many requests do i have
+bank.requests,en,requests waiting for us
+bank.requests,en,show hospital orders
+bank.requests,en,new orders from hospitals
+bank.requests,en,what requests are open
+bank.appointments,ar,مواعيد اليوم
+bank.appointments,ar,مين جاي اليوم
+bank.appointments,ar,كم موعد اليوم
+bank.appointments,ar,المتبرعين اليوم
+bank.appointments,ar,جدول اليوم
+bank.appointments,ar,مين حاجز اليوم
+bank.appointments,ar,مواعيد المتبرعين
+bank.appointments,en,today's appointments
+bank.appointments,en,who is coming today
+bank.appointments,en,appointments today
+bank.appointments,en,donors today
+bank.appointments,en,today's schedule
+bank.appointments,en,how many donors are booked today
+bank.appointments,en,list today appointments
+bank.appointments,en,who is scheduled today
+bank.expiring,ar,وحدات قربت تنتهي
+bank.expiring,ar,الصلاحية
+bank.expiring,ar,وش اللي بينتهي
+bank.expiring,ar,وحدات بتنتهي صلاحيتها
+bank.expiring,ar,الهدر
+bank.expiring,ar,الوحدات المنتهية قريب
+bank.expiring,ar,تواريخ الانتهاء
+bank.expiring,ar,وش بيخرب قريب
+bank.expiring,ar,الوحدات اللي بتخلص صلاحيتها
+bank.expiring,ar,وش ينتهي هالاسبوع
+bank.expiring,ar,قائمة الوحدات القريبة من الانتهاء
+bank.expiring,ar,كم وحدة بتنتهي
+bank.expiring,en,expiring units
+bank.expiring,en,units about to expire
+bank.expiring,en,expiry dates
+bank.expiring,en,what is expiring soon
+bank.expiring,en,waste
+bank.expiring,en,units expiring this week
+bank.expiring,en,which blood will expire
+bank.expiring,en,expiry list
+bank.expiring,en,blood close to expiry
+bank.calls,ar,ملخص النداءات
+bank.calls,ar,كم تواصلنا
+bank.calls,ar,كم وافق من المتبرعين
+bank.calls,ar,ردود المتبرعين
+bank.calls,ar,كم متبرع رد
+bank.calls,ar,نتائج النداءات
+bank.calls,ar,كم واحد وصله النداء
+bank.calls,en,calls summary
+bank.calls,en,how many donors accepted
+bank.calls,en,donor responses
+bank.calls,en,how many did we contact
+bank.calls,en,call results
+bank.calls,en,how many donors did we call
+bank.calls,en,donor call results
+bank.calls,en,who accepted our call
+bank.calls,en,summary of donor calls
+hospital.requests,ar,حالة طلباتي
+hospital.requests,ar,وين وصل طلبي
+hospital.requests,ar,طلباتي
+hospital.requests,ar,تتبع الطلب
+hospital.requests,ar,وش صار على الطلب
+hospital.requests,ar,متى يوصل الدم
+hospital.requests,ar,هل انحجز طلبي
+hospital.requests,ar,آخر طلباتي
+hospital.requests,ar,حالة الطلب
+hospital.requests,ar,وش صار على طلب الدم
+hospital.requests,ar,طلب الدم وين وصل
+hospital.requests,en,my requests
+hospital.requests,en,track my request
+hospital.requests,en,request status
+hospital.requests,en,where is my order
+hospital.requests,en,did my request get reserved
+hospital.requests,en,show my blood requests
+hospital.requests,en,is my order on the way
+hospital.requests,en,has my request been received
+hospital.requests,en,latest request status
+hospital.requests,en,status of the blood order
+hospital.requests,en,where is my blood order
+hospital.find,ar,وين القى O-
+hospital.find,ar,مين عنده A+ قريب
+hospital.find,ar,ابحث عن B- قريب مني
+hospital.find,ar,اي بنك عنده AB-
+hospital.find,ar,وين فيه O+
+hospital.find,ar,ابي فصيلة او سالب
+hospital.find,ar,دور لي على اي موجب
+hospital.find,ar,فيه A- قريب
+hospital.find,ar,وين القى فصيلة
+hospital.find,ar,مين عنده دم
+hospital.find,ar,ابي اعرف البنوك اللي عندها O-
+hospital.find,ar,دور لي فصيلة
+hospital.find,ar,وين احصل دم لمريض
+hospital.find,ar,اي بنك فيه A+ الحين
+hospital.find,ar,ابحث عن فصيلة
+hospital.find,en,find O- nearby
+hospital.find,en,which bank has A+
+hospital.find,en,search for B- near me
+hospital.find,en,where can i find AB-
+hospital.find,en,who has O+
+hospital.find,en,which bank has B- available
+hospital.find,en,find AB+ near me
+hospital.find,en,nearest bank with O+
+hospital.find,en,where is A+ available
+hospital.find,en,search for a blood type
+hospital.find,en,which banks have O- now
+hospital.find,en,find blood for my patient
+hospital.urgency,ar,وش الفرق بين عاجل وعاجل جدا
+hospital.urgency,ar,متى اختار عاجل جدا
+hospital.urgency,ar,الاولوية
+hospital.urgency,ar,وش معنى عاجل جدا
+hospital.urgency,ar,عاجل ولا عاجل جدا
+hospital.urgency,ar,شرح الاولويات
+hospital.urgency,en,urgent vs very urgent
+hospital.urgency,en,difference between urgent and very urgent
+hospital.urgency,en,what does very urgent mean
+hospital.urgency,en,priority levels
+hospital.urgency,en,what is very urgent
+hospital.urgency,en,when to mark a request urgent
+hospital.urgency,en,explain urgency levels
+hospital.how,ar,كيف ارسل طلب دم
+hospital.how,ar,كيف اطلب دم
+hospital.how,ar,ابي اطلب دم
+hospital.how,ar,طريقة الطلب
+hospital.how,ar,خطوات طلب الدم
+hospital.how,ar,ابغى ارسل طلب
+hospital.how,ar,كيف اسوي طلب
+hospital.how,ar,ابي اطلب وحدات دم لمريض
+hospital.how,ar,طلب دم لمريض
+hospital.how,en,how do i request blood
+hospital.how,en,request blood
+hospital.how,en,how to send a request
+hospital.how,en,new blood request
+hospital.how,en,steps to request blood
+hospital.how,en,how do i place a blood request
+hospital.how,en,i need blood for a patient
+hospital.how,en,submit a new blood order
+hospital.how,en,how to request units
+hospital.how,en,order blood for a patient
+hospital.how,en,place a blood order
+hospital.how,en,how to ask for blood units
+common.support,ar,ابي اكلم الدعم
+common.support,ar,الدعم الفني
+common.support,ar,رقم الدعم
+common.support,ar,كيف اتواصل معكم
+common.support,ar,ايميل الدعم
+common.support,ar,عندي مشكلة في الموقع
+common.support,ar,ابي اشتكي
+common.support,ar,التواصل معكم
+common.support,ar,رقم التواصل
+common.support,ar,ابي اكلم احد
+common.support,ar,خدمة العملاء
+common.support,ar,ابي رقمكم
+common.support,ar,وش ايميلكم
+common.support,ar,الموقع فيه خلل
+common.support,ar,ما قدرت اسجل دخول
+common.support,ar,نسيت كلمة المرور وما ضبطت
+common.support,ar,ابي ارسل ملاحظة
+common.support,ar,عندي اقتراح
+common.support,ar,وين اتواصل
+common.support,ar,ابي موظف
+common.support,ar,تواصل معنا
+common.support,ar,فيه مشكلة
+common.support,ar,الموقع ما يشتغل عندي
+common.support,ar,ابي مساعدة من شخص
+common.support,ar,كيف اوصل للادارة
+common.support,ar,رقم جوالكم
+common.support,ar,ابي اكلمكم
+common.support,ar,ابي رقم جوال للتواصل
+common.support,ar,عندي شكوى
+common.support,ar,ابغى اتواصل مع فريق الموقع
+common.support,ar,فيه خطا في الصفحة
+common.support,ar,ما يفتح معي الموقع
+common.support,ar,ابي اعطيكم ملاحظات
+common.support,ar,وش رقم خدمة العملاء
+common.support,ar,ابي ايميل اراسلكم عليه
+common.support,ar,الصفحة علقت
+common.support,ar,ابي اكلم مسؤول
+common.support,ar,ابي دعم
+common.support,en,contact support
+common.support,en,support
+common.support,en,how can i contact you
+common.support,en,customer service
+common.support,en,support email
+common.support,en,support phone number
+common.support,en,i have a problem with the site
+common.support,en,talk to a human
+common.support,en,i want to complain
+common.support,en,report a bug
+common.support,en,the website is not working
+common.support,en,contact us
+common.support,en,i need to talk to someone
+common.support,en,your email address
+common.support,en,i cannot log in
+common.support,en,send feedback
+common.support,en,technical support
+common.support,en,who do i contact
+common.support,en,customer support number
+common.support,en,i want to report a problem
+common.support,en,email address for help
+common.support,en,how do i reach the team
+common.support,en,i found a bug
+common.support,en,page not loading
+common.support,en,speak to an agent
+common.support,en,contact the admin
+info.health,ar,ابي اتبرع بس قبل اسبوع تعبت
+info.health,ar,تعبت
+info.health,ar,انا تعبان
+info.health,ar,كنت مريض اقدر اتبرع
+info.health,ar,عندي حرارة اقدر اتبرع
+info.health,ar,عندي زكام
+info.health,ar,فيني انفلونزا
+info.health,ar,عندي كحة اتبرع
+info.health,ar,اخذت مضاد حيوي اقدر اتبرع
+info.health,ar,اخذ دواء ينفع اتبرع
+info.health,ar,عندي سكر اقدر اتبرع
+info.health,ar,عندي ضغط
+info.health,ar,مريض سكري هل يتبرع
+info.health,ar,عندي فقر دم
+info.health,ar,عندي انيميا
+info.health,ar,الهيموجلوبين عندي منخفض
+info.health,ar,دخت بعد التبرع
+info.health,ar,حسيت بدوخة
+info.health,ar,سويت عملية اقدر اتبرع
+info.health,ar,خلعت ضرس امس
+info.health,ar,سويت حجامة
+info.health,ar,سويت وشم
+info.health,ar,تاتو يمنع التبرع
+info.health,ar,انا حامل اقدر اتبرع
+info.health,ar,مرضعة اقدر اتبرع
+info.health,ar,كنت مسافر وتعبت
+info.health,ar,عندي صداع
+info.health,ar,ما نمت زين
+info.health,ar,عندي التهاب
+info.health,ar,مرضت الاسبوع اللي فات
+info.health,ar,كان فيني حمى
+info.health,ar,جاني كورونا
+info.health,ar,تعبانة شوي
+info.health,ar,صحتي مو زينة
+info.health,ar,اقدر اتبرع وانا مريض
+info.health,ar,هل المرض يمنع التبرع
+info.health,ar,عندي مرض مزمن
+info.health,ar,عندي التهاب كبد
+info.health,ar,عندي ربو اتبرع
+info.health,ar,ابي اتبرع بس اخذ علاج
+info.health,ar,امس كان فيني حرارة
+info.health,ar,تعبت قبل يومين
+info.health,ar,قبل شهر سويت عملية
+info.health,ar,عندي برد
+info.health,ar,فيني رشح
+info.health,ar,وش الامراض اللي تمنع التبرع
+info.health,ar,عندي اسهال
+info.health,ar,دايخ
+info.health,ar,ضغطي نازل
+info.health,ar,ضغطي مرتفع اتبرع
+info.health,ar,عندي حساسية اتبرع
+info.health,ar,سلامتي بعد التبرع
+info.health,ar,اغمى علي بعد التبرع
+info.health,ar,امس كان عندي زكام اتبرع ولا لا
+info.health,ar,عندي حمى خفيفة
+info.health,ar,متعب شوي اقدر اتبرع
+info.health,ar,كنت تعبان الشهر اللي فات
+info.health,ar,اخذت بنادول اقدر اتبرع
+info.health,ar,هل الدواء يمنع التبرع
+info.health,ar,عندي امراض اقدر اتبرع
+info.health,ar,هل السكري يمنع التبرع
+info.health,ar,عندي ضغط عالي
+info.health,ar,سويت عملية بسيطة
+info.health,ar,خلعت سن
+info.health,ar,تعبت بعد التبرع
+info.health,ar,حسيت بدوار بعد ما تبرعت
+info.health,ar,هل الحامل تتبرع
+info.health,ar,سويت تاتو قبل شهر
+info.health,ar,عندي الم في بطني
+info.health,ar,عندي نزلة برد
+info.health,ar,حرارتي مرتفعة
+info.health,ar,صحتي تعبانة
+info.health,ar,اخذ مضاد الحين
+info.health,ar,جاني فيروس
+info.health,ar,مريض بالقلب اقدر اتبرع
+info.health,en,i was sick last week can i donate
+info.health,en,i feel sick
+info.health,en,i am tired
+info.health,en,i have a fever
+info.health,en,i have a cold can i donate
+info.health,en,i took antibiotics
+info.health,en,i am on medication
+info.health,en,i have diabetes can i donate
+info.health,en,i have high blood pressure
+info.health,en,i have anemia
+info.health,en,low hemoglobin
+info.health,en,i felt dizzy after donating
+info.health,en,i had surgery
+info.health,en,i had a tooth extracted
+info.health,en,i got a tattoo
+info.health,en,i am pregnant can i donate
+info.health,en,i am breastfeeding
+info.health,en,i have the flu
+info.health,en,i was ill recently
+info.health,en,can i donate if i am sick
+info.health,en,which diseases prevent donation
+info.health,en,i have a chronic disease
+info.health,en,i fainted after giving blood
+info.health,en,i have a headache
+info.health,en,i had covid
+info.health,en,i have a cough
+info.health,en,i am not feeling well
+info.health,en,i had hepatitis
+info.health,en,i feel weak
+info.health,en,i was sick yesterday
+info.health,en,i have a slight fever
+info.health,en,can i donate while taking medicine
+info.health,en,does medication prevent donating
+info.health,en,i have heart disease
+info.health,en,i felt faint after donating
+info.health,en,can pregnant women donate
+info.health,en,i had a tattoo last month
+info.health,en,i have a virus
+info.health,en,my temperature is high
+info.health,en,i had a minor surgery
+info.health,en,i am recovering from the flu
+common.howareyou,ar,كيفك
+common.howareyou,ar,كيف حالك
+common.howareyou,ar,شلونك
+common.howareyou,ar,وش اخبارك
+common.howareyou,ar,كيف الحال
+common.howareyou,ar,عساك طيب
+common.howareyou,ar,شخبارك
+common.howareyou,ar,كيفك اليوم
+common.howareyou,ar,انت بخير
+common.howareyou,ar,وش علومك
+common.howareyou,ar,كيف امورك
+common.howareyou,ar,عساك بخير
+common.howareyou,ar,كيف صحتك
+common.howareyou,ar,وشلونك
+common.howareyou,ar,كيف الاحوال
+common.howareyou,ar,اخبارك
+common.howareyou,ar,كيفك يا مساعد
+common.howareyou,ar,وشلونك اليوم
+common.howareyou,ar,كيف يومك
+common.howareyou,ar,ان شاء الله بخير
+common.howareyou,ar,كيف حالك يا بوت
+common.howareyou,ar,كيف الدنيا معك
+common.howareyou,ar,مرتاح
+common.howareyou,ar,بخير انت
+common.howareyou,en,how are you
+common.howareyou,en,how are you doing
+common.howareyou,en,how is it going
+common.howareyou,en,how are things
+common.howareyou,en,are you ok
+common.howareyou,en,how do you do
+common.howareyou,en,whats up
+common.howareyou,en,how have you been
+common.howareyou,en,how is your day
+common.howareyou,en,how are u
+common.howareyou,en,you good
+common.howareyou,en,how you doing
+common.howareyou,en,hope you are well
+common.bot,ar,مين انت
+common.bot,ar,انت مين
+common.bot,ar,وش انت
+common.bot,ar,انت بوت
+common.bot,ar,انت روبوت
+common.bot,ar,انت انسان
+common.bot,ar,وش اسمك
+common.bot,ar,انت ذكاء اصطناعي
+common.bot,ar,مين سواك
+common.bot,ar,مين برمجك
+common.bot,ar,انت حقيقي
+common.bot,ar,كم عمرك
+common.bot,ar,انت شات جي بي تي
+common.bot,ar,تفهم عربي
+common.bot,ar,تتكلم انجليزي
+common.bot,ar,تعرفني
+common.bot,ar,انت شخص حقيقي
+common.bot,ar,اكلم بوت ولا انسان
+common.bot,ar,مين اللي يرد علي
+common.bot,ar,وش نوعك
+common.bot,ar,كيف تفهم كلامي
+common.bot,ar,انت ذكي
+common.bot,ar,وش تكون
+common.bot,ar,عرفني بنفسك
+common.bot,ar,انت موظف
+common.bot,ar,انت مبرمج
+common.bot,en,who are you
+common.bot,en,are you a bot
+common.bot,en,are you human
+common.bot,en,what is your name
+common.bot,en,are you a robot
+common.bot,en,are you ai
+common.bot,en,who made you
+common.bot,en,who built you
+common.bot,en,are you real
+common.bot,en,how old are you
+common.bot,en,are you chatgpt
+common.bot,en,do you speak arabic
+common.bot,en,am i talking to a bot
+common.bot,en,who is replying
+common.bot,en,introduce yourself
+common.bot,en,what are you
+common.bot,en,are you a person
+common.bot,en,is this automated
+common.bye,ar,مع السلامة
+common.bye,ar,باي
+common.bye,ar,سلام عليكم مع السلامة
+common.bye,ar,الله يحفظك
+common.bye,ar,نلتقي
+common.bye,ar,في امان الله
+common.bye,ar,يلا باي
+common.bye,ar,اشوفك
+common.bye,ar,تصبح على خير
+common.bye,ar,استودعك الله
+common.bye,ar,خلاص ما ابي شي
+common.bye,ar,ما ابي شي ثاني
+common.bye,ar,بس كذا
+common.bye,ar,باي باي
+common.bye,ar,الى اللقاء
+common.bye,ar,يلا اجل مع السلامه
+common.bye,ar,اشوفك بعدين
+common.bye,ar,الله معك
+common.bye,ar,وداعا
+common.bye,ar,اطلع الحين باي
+common.bye,ar,خلاص بقفل
+common.bye,ar,نتكلم بعدين
+common.bye,ar,يعطيك العافية مع السلامة
+common.bye,ar,الله يحفظك مع السلامة
+common.bye,ar,تصبحون على خير
+common.bye,ar,سلام
+common.bye,ar,رايح الحين
+common.bye,en,bye
+common.bye,en,goodbye
+common.bye,en,see you
+common.bye,en,see you later
+common.bye,en,good night
+common.bye,en,that is all
+common.bye,en,nothing else
+common.bye,en,bye bye
+common.bye,en,take care
+common.bye,en,talk later
+common.bye,en,ok bye
+common.bye,en,i have to go
+common.bye,en,catch you later
+common.bye,en,good bye and thanks
+common.bye,en,gotta go
+common.bye,en,later
+common.bye,en,farewell
+common.bye,en,see ya

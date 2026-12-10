@@ -1,0 +1,217 @@
+{
+ "_note": "كل قصد يتعلمه المودل: مين يستخدمه (roles)، ولو الرد يختلف حسب المستخدم (handler) — الكلمات القصيرة (تمام/اوكي/كفو/باي) يعرفها الشات من قائمة ثابتة SMALL_TALK في backend/chatbot.py قبل المودل",
+ "labels": {
+  "common.greeting": {
+   "roles": [
+    "visitor",
+    "donor",
+    "bank",
+    "hospital"
+   ]
+  },
+  "common.thanks": {
+   "roles": [
+    "visitor",
+    "donor",
+    "bank",
+    "hospital"
+   ]
+  },
+  "common.help": {
+   "roles": [
+    "visitor",
+    "donor",
+    "bank",
+    "hospital"
+   ]
+  },
+  "common.none": {
+   "roles": [
+    "visitor",
+    "donor",
+    "bank",
+    "hospital"
+   ]
+  },
+  "common.support": {
+   "roles": [
+    "visitor",
+    "donor",
+    "bank",
+    "hospital"
+   ]
+  },
+  "common.howareyou": {
+   "roles": [
+    "visitor",
+    "donor",
+    "bank",
+    "hospital"
+   ]
+  },
+  "common.bot": {
+   "roles": [
+    "visitor",
+    "donor",
+    "bank",
+    "hospital"
+   ]
+  },
+  "common.bye": {
+   "roles": [
+    "visitor",
+    "donor",
+    "bank",
+    "hospital"
+   ]
+  },
+  "info.about": {
+   "roles": [
+    "visitor",
+    "donor"
+   ]
+  },
+  "info.rules": {
+   "roles": [
+    "visitor",
+    "donor"
+   ]
+  },
+  "info.health": {
+   "roles": [
+    "visitor",
+    "donor",
+    "bank",
+    "hospital"
+   ],
+   "handler": {
+    "bank": "common.unwell",
+    "hospital": "common.unwell"
+   }
+  },
+  "info.compatibility": {
+   "roles": [
+    "visitor",
+    "donor",
+    "bank",
+    "hospital"
+   ]
+  },
+  "visitor.register": {
+   "roles": [
+    "visitor"
+   ]
+  },
+  "nearest": {
+   "roles": [
+    "visitor",
+    "donor"
+   ],
+   "handler": {
+    "visitor": "visitor.nearest",
+    "donor": "donor.nearest"
+   }
+  },
+  "shortage": {
+   "roles": [
+    "visitor",
+    "donor",
+    "bank"
+   ],
+   "handler": {
+    "visitor": "visitor.needed",
+    "donor": "visitor.needed",
+    "bank": "bank.low"
+   }
+  },
+  "donor.eligibility": {
+   "roles": [
+    "donor",
+    "visitor"
+   ],
+   "handler": {
+    "visitor": "info.rules"
+   }
+  },
+  "donor.appointment": {
+   "roles": [
+    "donor",
+    "visitor"
+   ],
+   "handler": {
+    "visitor": "visitor.register"
+   }
+  },
+  "donor.urgent": {
+   "roles": [
+    "donor",
+    "visitor"
+   ],
+   "handler": {
+    "visitor": "visitor.register"
+   }
+  },
+  "donor.points": {
+   "roles": [
+    "donor"
+   ]
+  },
+  "donor.tips": {
+   "roles": [
+    "donor",
+    "visitor"
+   ]
+  },
+  "bank.stock_type": {
+   "roles": [
+    "bank"
+   ]
+  },
+  "bank.forecast": {
+   "roles": [
+    "bank"
+   ]
+  },
+  "bank.requests": {
+   "roles": [
+    "bank"
+   ]
+  },
+  "bank.appointments": {
+   "roles": [
+    "bank"
+   ]
+  },
+  "bank.expiring": {
+   "roles": [
+    "bank"
+   ]
+  },
+  "bank.calls": {
+   "roles": [
+    "bank"
+   ]
+  },
+  "hospital.requests": {
+   "roles": [
+    "hospital"
+   ]
+  },
+  "hospital.find": {
+   "roles": [
+    "hospital"
+   ],
+   "_note": "خدمة \"وين ألقى فصيلة؟\" انشالت: لو المستشفى سأل كذا، الشات يوضح إن النظام يختار البنك تلقائيًا ويعطيه زر طلب دم جديد"
+  },
+  "hospital.urgency": {
+   "roles": [
+    "hospital"
+   ]
+  },
+  "hospital.how": {
+   "roles": [
+    "hospital"
+   ]
+  }
+ }
+}
