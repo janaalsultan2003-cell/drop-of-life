@@ -155,3 +155,17 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# ---- Drop of Life ----
+# Secrets (Gmail App Password) — never commit
+backend/.env
+.env
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+# Runtime state (appointment reminders already sent)
+backend/.reminded.json
+# Frontend build output
+drop-of-life-react/dist/
