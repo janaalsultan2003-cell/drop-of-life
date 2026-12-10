@@ -5,7 +5,7 @@ The backend loads the saved files from `ml/models/` (see `backend/forecast.py` a
 
 | Notebook | Output file | Model |
 |---|---|---|
-| — | `models/shortage_model.pkl` | Logistic Regression (StandardScaler + class_weight=balanced): shortage within 7 days |
+| `notebooks/01_Shortage_Model.ipynb` | `models/shortage_model.pkl` | Logistic Regression (StandardScaler + class_weight=balanced): shortage within 7 days |
 | `notebooks/02_Demand_Model.ipynb` | `models/demand_model.pkl` | Random Forest Regressor (300 trees): demand for the next 7 days |
 | `notebooks/03_Matching_Score.ipynb` | `models/matching_config.json` | Donor matching score: 0.4 distance (max 40 km) + 0.3 blood type + 0.3 experience (max 8 donations) |
 
